@@ -1,0 +1,12 @@
+# Project-specific checks on top of what devdoctor finds by itself.
+checks:
+  - name: API port
+    port: 3000
+
+  - name: Seed data
+    file: data/seed.json
+    severity: warn
+    hint: Download it from the team drive into data/
+
+  - command: git
+    version: ">=2.30"

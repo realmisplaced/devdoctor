@@ -1,0 +1,37 @@
+{
+  "name": "devdoctor",
+  "version": "0.1.0",
+  "description": "Zero-config health check for your dev environment. Finds out why a repo won't run on your machine, and fixes it.",
+  "type": "module",
+  "bin": {
+    "devdoctor": "bin/devdoctor.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "doctor",
+    "dev-environment",
+    "onboarding",
+    "cli",
+    "healthcheck",
+    "works-on-my-machine",
+    "env",
+    "automation",
+    "ai-agents"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/realmisplaced/devdoctor.git"
+  },
+  "homepage": "https://github.com/realmisplaced/devdoctor#readme",
+  "bugs": "https://github.com/realmisplaced/devdoctor/issues"
+}
